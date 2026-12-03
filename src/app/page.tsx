@@ -31,7 +31,6 @@ export default async function Home() {
           repo={stats.repos.find(
             (r) => r.name === featuredProjects[2].repoName
           )}
-          className="sm:col-span-2"
           style={{ animationDelay: "400ms" }}
         />
         <ProjectCard
@@ -41,7 +40,14 @@ export default async function Home() {
           )}
           style={{ animationDelay: "480ms" }}
         />
-        <ContactCard style={{ animationDelay: "560ms" }} />
+        <ProjectCard
+          project={featuredProjects[3]}
+          repo={stats.repos.find(
+            (r) => r.name === featuredProjects[3].repoName
+          )}
+          style={{ animationDelay: "560ms" }}
+        />
+        <ContactCard style={{ animationDelay: "640ms" }} />
       </div>
     </main>
   );

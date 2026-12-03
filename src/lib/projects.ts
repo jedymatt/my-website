@@ -34,4 +34,13 @@ export const featuredProjects: FeaturedProject[] = [
     liveUrl: "https://kadasahod.com",
     tags: ["TypeScript", "Next.js", "Web App"],
   },
+  {
+    slug: "design-things",
+    title: "Design Things",
+    description:
+      "Unofficial redesign concepts of real sites, each with a working demo, design system, type scale and component docs. Starts with Virtual Pag-IBIG.",
+    repoName: "design-things",
+    liveUrl: "https://design-things.vercel.app",
+    tags: ["React", "TypeScript", "Design"],
+  },
 ];
